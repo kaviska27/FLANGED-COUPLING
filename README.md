@@ -4,6 +4,10 @@
 ## 1. AIM
 To assemble the given flanged coupling components and study their construction and working principle.
 
+NAME : KAVISKA B  
+
+REG NO. : 212224250008
+
 ## 2. APPARATUS REQUIRED
 1. Flanged coupling components.
 2. Spanner.

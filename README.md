@@ -46,6 +46,4 @@ Thus, the flanged coupling joint assembly was successfully assembled and its con
 
 <img width="960" height="508" alt="image" src="https://github.com/user-attachments/assets/8c9b43e5-7e61-45ef-a4d9-4dfec256daaa" />
 
-3. Bolts
-4. Nuts
-5. Keys
+
